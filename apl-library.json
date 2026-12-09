@@ -1,20 +1,20 @@
 {
-  "name": "hierarchicalforecast",
-  "package": "hierarchicalforecast",
-  "version": "1.0.0",
-  "title": "مكتبة hierarchicalforecast — مكتبة hierarchicalforecast للغة APL للغة APL",
-  "description": "مكتبة hierarchicalforecast للغة APL. كلمات عربية للغة APL تلف حزمة hierarchicalforecast.",
-  "entry": "hierarchicalforecast_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hierarchicalforecast"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hierarchicalforecast"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hierarchicalforecast"
+ "name": "hierarchicalforecast",
+ "package": "hierarchicalforecast",
+ "version": "1.0.0",
+ "title": "مكتبة hierarchicalforecast للغة APL",
+ "description": "مكتبة hierarchicalforecast للغة APL. كلمات عربية للغة APL تلف حزمة hierarchicalforecast.",
+ "entry": "hierarchicalforecast_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hierarchicalforecast"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hierarchicalforecast"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hierarchicalforecast"
 }
